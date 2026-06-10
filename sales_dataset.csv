@@ -1,0 +1,16 @@
+Order_ID,Customer,Region,Product_Category,Sales,Profit
+1001,Rahul,South,Electronics,45000,8000
+1002,Ananya,West,Clothing,12000,2500
+1003,Vikram,North,Furniture,30000,6000
+1004,Sneha,South,Electronics,52000,10000
+1005,Arjun,East,Clothing,15000,3000
+1006,Priya,West,Furniture,27000,5500
+1007,Rohan,North,Electronics,48000,9000
+1008,Kavya,South,Clothing,14000,2800
+1009,Amit,East,Furniture,35000,7000
+1010,Neha,West,Electronics,55000,11000
+1011,Sahil,North,Clothing,16000,3200
+1012,Divya,South,Furniture,33000,6500
+1013,Kiran,East,Electronics,50000,9500
+1014,Meera,West,Clothing,18000,3500
+1015,Varun,North,Furniture,37000,7500
